@@ -1,0 +1,182 @@
+{
+  "en": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "de": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "es": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "fr": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "it": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "ja": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "ko": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "pt": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "ru": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "zh_CN": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "zh_TW": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  },
+  "uk": {
+    "translation": {
+      "CI Pulse": "CI Pulse",
+      "Settings": "Settings",
+      "Widget Personalization": "Widget Personalization",
+      "Text Color": "Text Color",
+      "Accent Color": "Accent Color",
+      "Background Color": "Background Color",
+      "Background Transparency": "Background Transparency",
+      "Repositories": "Repositories",
+      "GitHub user (review queue)": "GitHub user (review queue)",
+      "GitHub token (optional)": "GitHub token (optional)",
+      "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it.": "Up to four owner/repo, separated by commas. On top, the checks of each default branch (an image built after a merge shows there); below, the open pull requests with their CI stages: green passed, red failed, a red flag over the stage that runs. NEW marks a pull request that appeared since you last looked, until you tap it. With your GitHub user, YOUR REVIEW marks the ones waiting for you, and reviews asked in other repositories are counted. Public repositories need no token and update every 5 minutes; a fine-grained token with read-only Checks, Contents and Pull requests access allows private ones and updates every minute. Tap a row to open it."
+    }
+  }
+}

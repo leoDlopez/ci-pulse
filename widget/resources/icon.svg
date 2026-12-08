@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <title>CI Pulse</title>
+    <rect x="2" y="17" width="8" height="9" fill="#ffffff"/>
+    <rect x="12" y="17" width="8" height="9" fill="#ffffff"/>
+    <rect x="22" y="17" width="8" height="9" fill="#ffffff" opacity=".4"/>
+    <rect x="15" y="4" width="2" height="12" fill="#ffffff"/>
+    <path d="M17 4h9l-3 3.5 3 3.5h-9z" fill="#ffffff"/>
+</svg>

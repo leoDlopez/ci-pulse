@@ -1,0 +1,16 @@
+CI Pulse
+Copyright 2026 leoDlopez
+
+This widget is derived from CI Radar, part of icue-edge-widgets
+(https://github.com/inerthel-agi/icue-edge-widgets) by inerthel-agi,
+licensed under the Apache License, Version 2.0.
+
+Changes from CI Radar: a new visual design (a stage race: pull requests as
+riders with bib numbers, CI checks as stages, a flag over the stage that
+runs), stage columns aligned per pipeline, new name, widget id, icon and
+defaults. widget/scripts/widget-runtime.js and widget/styles/xeneon-widget.css
+are copied from icue-edge-widgets/shared without changes.
+
+Barlow Condensed (widget/styles/*.woff2) is Copyright 2017 The Barlow Project
+Authors, licensed under the SIL Open Font License 1.1; see
+widget/resources/OFL-BarlowCondensed.txt.
