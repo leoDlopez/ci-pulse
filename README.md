@@ -2,7 +2,7 @@
 
 Pull requests and Docker builds on your CORSAIR XENEON EDGE: what needs you, what you can merge, and which image is ready to deploy.
 
-![CI Pulse at size S (840×344)](docs/preview-s.png)
+![CI Pulse filling a XENEON EDGE, over a wallpaper](docs/hero.png)
 
 CI Pulse answers three questions:
 
@@ -11,6 +11,10 @@ CI Pulse answers three questions:
 - **What can I deploy?** Builds that run after a merge, such as a Docker image, once the job that publishes the image has succeeded.
 
 It only reads. CI Pulse never merges, approves, re-runs or deploys anything: tapping an item opens it on GitHub.
+
+<p align="center"><img src="docs/preview-s.png" width="640" alt="CI Pulse at size S (840×344), Apple Style"></p>
+
+The background is translucent, so your EDGE wallpaper stays visible behind the cards. Transparency, colors and Style are settings.
 
 ## Install
 
@@ -166,11 +170,19 @@ The tokens are kept in the widget's iCUE settings, on your PC, and are only sent
 | *No workflow named …* / *No job … in this run* | Check the Deploy watch names against the Actions tab of the repository. |
 | *GitHub rate limit reached* | Without a token, GitHub allows 60 requests an hour. Add a token. |
 
-## Sizes
+## Sizes and Styles
 
-CI Pulse fits every XENEON EDGE size, from 840×344 to 2536×696. The larger sizes add each pull request's check names and each build's jobs.
+CI Pulse fits every XENEON EDGE size, from 840×344 to 2536×696. The larger sizes add each pull request's check names and each build's jobs; on a tall slot the builds move to the top.
 
-![CI Pulse at size M (840×696)](docs/preview-m.png)
+<p align="center"><img src="docs/preview-m.png" width="560" alt="CI Pulse at size M (840×696), Terminal Style"></p>
+
+It follows the shared Style presets of the XENEON EDGE widgets, so it can match the rest of your dashboard:
+
+| Google | Synthwave | Corsair |
+|---|---|---|
+| ![Google Style](docs/style-google.png) | ![Synthwave Style](docs/style-synthwave.png) | ![Corsair Style](docs/style-corsair.png) |
+
+The pull requests and repositories in these pictures are made up.
 
 ## Build
 
