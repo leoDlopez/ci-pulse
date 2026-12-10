@@ -5,12 +5,11 @@ This widget is derived from CI Radar, part of icue-edge-widgets
 (https://github.com/inerthel-agi/icue-edge-widgets) by inerthel-agi,
 licensed under the Apache License, Version 2.0.
 
-Changes from CI Radar: a new visual design (a stage race: pull requests as
-riders with bib numbers, CI checks as stages, a flag over the stage that
-runs), stage columns aligned per pipeline, new name, widget id, icon and
-defaults. widget/scripts/widget-runtime.js and widget/styles/xeneon-widget.css
-are copied from icue-edge-widgets/shared without changes.
+Changes from CI Radar: a new visual design (translucent tiles and build cards
+styled by the shared Style presets), GitHub's merge state for merge
+readiness, post-merge workflow watches, several owners with one token each,
+settings validation, new name, widget id, icon and defaults.
 
-Barlow Condensed (widget/styles/*.woff2) is Copyright 2017 The Barlow Project
-Authors, licensed under the SIL Open Font License 1.1; see
-widget/resources/OFL-BarlowCondensed.txt.
+widget/scripts/widget-runtime.js, widget/styles/xeneon-widget.css and
+widget/styles/widget-styles.css are copied from icue-edge-widgets/shared
+without changes.

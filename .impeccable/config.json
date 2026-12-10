@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "widget/styles/widget-styles.css"
+        ],
+        "createdAt": "2026-12-09T00:52:40.379Z",
+        "reason": "Shared Style system (Aurora preset glow) copied verbatim from icue-edge-widgets; the owner's brief requires reusing it unchanged"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "widget/styles/widget-styles.css"
+        ],
+        "createdAt": "2026-12-09T00:59:17.790Z",
+        "reason": "Shared Style system preset copied verbatim from icue-edge-widgets; the owner's brief requires reusing it unchanged"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "consolas",
+        "createdAt": "2026-12-09T01:09:00.590Z",
+        "reason": "DESIGN.md Typography documents Consolas/Cascadia Mono for commit SHAs only (documenter derived it from the shipped build)"
+      }
+    ]
+  }
+}

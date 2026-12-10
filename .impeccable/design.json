@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T19:30:00Z",
+  "title": "Design System: CI Pulse",
+  "extensions": {
+    "colorMeta": {
+      "state-ok-seed": { "role": "secondary", "displayName": "Pass Green (seed)", "canonical": "color-mix(in oklab, #3fb950 72%, var(--x-text))", "tonalRamp": ["oklch(15% 0.04 145)", "oklch(27% 0.08 145)", "oklch(39% 0.12 145)", "oklch(51% 0.15 145)", "oklch(63% 0.17 145)", "oklch(74% 0.14 145)", "oklch(85% 0.09 145)", "oklch(95% 0.03 145)"] },
+      "state-bad-seed": { "role": "secondary", "displayName": "Fail Red (seed)", "canonical": "color-mix(in oklab, #f85149 76%, var(--x-text))", "tonalRamp": ["oklch(15% 0.04 25)", "oklch(27% 0.09 25)", "oklch(39% 0.14 25)", "oklch(51% 0.18 25)", "oklch(63% 0.2 25)", "oklch(74% 0.15 25)", "oklch(85% 0.08 25)", "oklch(95% 0.03 25)"] },
+      "state-run-seed": { "role": "secondary", "displayName": "Running Amber (seed)", "canonical": "color-mix(in oklab, #d29922 76%, var(--x-text))", "tonalRamp": ["oklch(15% 0.03 80)", "oklch(27% 0.06 80)", "oklch(39% 0.09 80)", "oklch(51% 0.12 80)", "oklch(63% 0.14 80)", "oklch(74% 0.13 80)", "oklch(85% 0.08 80)", "oklch(95% 0.03 80)"] }
+    },
+    "typographyMeta": {
+      "title": { "displayName": "Title", "purpose": "Pull request title, one line, ellipsis; 22px at L and XL." },
+      "body": { "displayName": "Meta", "purpose": "Reason line and repo #n · age, muted; reason coloured by state role." },
+      "label": { "displayName": "Label", "purpose": "Chip words, check and job names, branch names." },
+      "numeral": { "displayName": "Numeral", "purpose": "done/total fraction; total at 18px/500 dim. Chip counts 20px/700." },
+      "headline": { "displayName": "Build verdict", "purpose": "Build card headline: Image ready, Building image, Build failed." }
+    },
+    "shadows": [
+      { "name": "lift", "value": "0 1px 2px color-mix(in srgb, var(--x-bg) calc((1 - var(--x-bg-opacity)) * 85%), transparent)", "purpose": "Text shadow for legibility over the wallpaper; zero at an opaque background." }
+    ],
+    "motion": [
+      { "name": "spin", "value": "rotate 1turn, 1.2s linear infinite", "purpose": "Running spinner icon." },
+      { "name": "breathe", "value": "opacity 1 to 0.45, 1.6s ease-in-out infinite", "purpose": "Running check pip." },
+      { "name": "changed", "value": "26% accent wash, 2.6s ease-out, once", "purpose": "A tile whose state changed since the last poll." },
+      { "name": "progress", "value": "width 0.6s cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Build progress bar fill." },
+      { "name": "press", "value": "scale(0.985) on :active", "purpose": "Only press feedback; no hover. All loops stop under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "narrow-696x416", "value": "max-width: 760px" },
+      { "name": "m-and-portrait", "value": "(min-height: 600px) and (max-width: 1000px), (max-aspect-ratio: 1/1)" },
+      { "name": "portrait", "value": "max-aspect-ratio: 1/1" },
+      { "name": "l-xl", "value": "min-width: 1600px" },
+      { "name": "tall-portrait", "value": "min-height: 1600px" },
+      { "name": "xl", "value": "min-width: 2400px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Summary chip",
+      "kind": "chip",
+      "refersTo": "summary-chip",
+      "description": "One count per question; tap filters the list, tap again clears. Invisible margin makes a 60px target.",
+      "html": "<span class=\"ds-chip\" role=\"button\" tabindex=\"0\" aria-pressed=\"false\"><svg class=\"ds-ic ds-ok\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"6.5\" cy=\"5.5\" r=\"2.5\"/><circle cx=\"6.5\" cy=\"18.5\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"12\" r=\"2.5\"/><path d=\"M6.5 8v8M6.5 8c0 3.4 3 4 8.5 4\"/></svg><b>2</b><span>can merge</span></span>",
+      "css": ".ds-chip { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 15px 0 12px; border-radius: var(--s-pill, 99px); background: var(--s-badge-bg, color-mix(in srgb, var(--x-text, #f5f5f7) 7%, transparent)); color: var(--s-badge-text, var(--x-muted, rgba(245,245,247,0.72))); font-size: 18px; white-space: nowrap; cursor: pointer; } .ds-chip::after { content: \"\"; position: absolute; inset: -10px -4px; } .ds-chip b { color: var(--x-text, #f5f5f7); font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-ic { width: 20px; height: 20px; } .ds-ok { color: color-mix(in oklab, #3fb950 72%, var(--x-text, #f5f5f7)); } .ds-chip:active { transform: scale(0.985); } .ds-chip:focus-visible, .ds-chip[aria-pressed=\"true\"] { outline: 2px solid var(--x-accent, #0a84ff); outline-offset: 3px; }"
+    },
+    {
+      "name": "Pull request tile",
+      "kind": "card",
+      "refersTo": "pr-tile",
+      "description": "State badge, title, coloured reason, fraction. Tap opens the pull request on GitHub.",
+      "html": "<article class=\"ds-tile\" role=\"button\" tabindex=\"0\"><span class=\"ds-badge ds-bad\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9 9l6 6M15 9l-6 6\"/></svg></span><span class=\"ds-t\">Rate limiter on the auth routes</span><span class=\"ds-frac\">2<small>/3</small></span><span class=\"ds-m\"><span class=\"ds-bad\">Docker image failed</span> · api-gateway #142 · 38 min</span></article>",
+      "css": ".ds-tile { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; grid-template-rows: auto auto; align-content: center; column-gap: 14px; row-gap: 1px; min-height: 60px; padding: 6px 16px 6px 10px; border-radius: min(var(--s-radius, 14px), 22px); border: var(--s-card-border, 1px solid color-mix(in srgb, var(--x-text, #f5f5f7) 15%, transparent)); background: var(--s-card-bg, color-mix(in srgb, var(--x-text, #f5f5f7) 7%, transparent)); color: var(--x-text, #f5f5f7); cursor: pointer; } .ds-badge { grid-row: 1 / span 2; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: color-mix(in srgb, currentColor 16%, transparent); } .ds-badge svg { width: 24px; height: 24px; } .ds-t { font-size: 21px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-frac { grid-column: 3; grid-row: 1 / span 2; align-self: center; font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; } .ds-frac small { font-size: 18px; font-weight: 500; opacity: 0.58; } .ds-m { grid-column: 2; font-size: 18px; line-height: 1.3; color: var(--x-muted, rgba(245,245,247,0.72)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-bad { color: color-mix(in oklab, #f85149 76%, var(--x-text, #f5f5f7)); } .ds-tile:active { transform: scale(0.985); } .ds-tile:focus-visible { outline: 2px solid var(--x-accent, #0a84ff); outline-offset: 2px; }"
+    },
+    {
+      "name": "Build card",
+      "kind": "card",
+      "refersTo": "build-card",
+      "description": "Post-merge workflow: verdict headline, amber progress while building, SHA and age.",
+      "html": "<article class=\"ds-dcard\" role=\"button\" tabindex=\"0\"><div class=\"ds-dh\"><b>api-gateway</b> <span class=\"ds-dim\">main</span></div><div class=\"ds-big\">Building image</div><div class=\"ds-bar\"><i></i></div><div class=\"ds-m\">2/3 jobs · push to ghcr.io</div></article>",
+      "css": ".ds-dcard { display: grid; gap: 8px; padding: 14px 16px; min-height: 60px; border-radius: min(var(--s-radius, 14px), 22px); border: var(--s-card-border, 1px solid color-mix(in srgb, var(--x-text, #f5f5f7) 15%, transparent)); background: var(--s-card-bg, color-mix(in srgb, var(--x-text, #f5f5f7) 7%, transparent)); color: var(--x-text, #f5f5f7); cursor: pointer; } .ds-dh { font-size: 20px; } .ds-dh b { font-weight: 650; } .ds-dim { color: var(--x-dim, rgba(245,245,247,0.58)); font-size: 18px; } .ds-big { font-size: 27px; font-weight: 650; line-height: 1.15; letter-spacing: -0.02em; } .ds-bar { height: var(--s-bar-h, 8px); border-radius: 99px; background: color-mix(in srgb, var(--x-text, #f5f5f7) 13%, transparent); overflow: hidden; } .ds-bar i { display: block; width: 66%; height: 100%; border-radius: inherit; background: color-mix(in oklab, #d29922 76%, var(--x-text, #f5f5f7)); } .ds-m { font-size: 18px; color: var(--x-muted, rgba(245,245,247,0.72)); } .ds-dcard:active { transform: scale(0.985); } .ds-dcard:focus-visible { outline: 2px solid var(--x-accent, #0a84ff); outline-offset: 2px; }"
+    },
+    {
+      "name": "New pill",
+      "kind": "chip",
+      "refersTo": "new-pill",
+      "description": "Marks a pull request that appeared in the last day and has not been opened from the widget.",
+      "html": "<span class=\"ds-new\">New</span>",
+      "css": ".ds-new { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: var(--s-pill, 99px); background: color-mix(in srgb, var(--x-accent, #0a84ff) 22%, transparent); color: color-mix(in oklab, var(--x-accent, #0a84ff) 70%, var(--x-text, #f5f5f7)); font-weight: 700; font-size: 18px; line-height: 1; }"
+    },
+    {
+      "name": "Check pips",
+      "kind": "custom",
+      "refersTo": "check-pip",
+      "description": "One bar per check at M and up: pass, fail, running (breathing), approval (ring), queued (track).",
+      "html": "<span class=\"ds-pips\"><i class=\"pass\"></i><i class=\"fail\"></i><i class=\"run\"></i><i class=\"approval\"></i><i></i></span>",
+      "css": ".ds-pips { display: inline-flex; gap: 4px; align-items: center; } .ds-pips i { width: 18px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--x-text, #f5f5f7) 13%, transparent); } .ds-pips i.pass { background: color-mix(in oklab, #3fb950 72%, var(--x-text, #f5f5f7)); } .ds-pips i.fail { background: color-mix(in oklab, #f85149 76%, var(--x-text, #f5f5f7)); } .ds-pips i.run { background: color-mix(in oklab, #d29922 76%, var(--x-text, #f5f5f7)); } .ds-pips i.approval { background: transparent; box-shadow: inset 0 0 0 2px color-mix(in oklab, #d29922 76%, var(--x-text, #f5f5f7)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Glance Strip",
+    "overview": "CI Pulse is a set of translucent tiles floating over the user's wallpaper on a 2560 x 720 touch strip, read from the corner of the eye at arm's length. It does not own a look. Colour, type and shape belong to the shared Style system of icue-edge-widgets (widget-styles.css, xeneon-widget.css, widget-runtime.js, copied verbatim and never edited); CI Pulse's own layer only consumes those tokens and adds a legibility layer for transparency, a state vocabulary, and per-slot density. The default Style is Apple; every rule must hold under all 22 presets.",
+    "keyCharacteristics": [
+      "Palette-free: every surface, text and accent colour is a --x-* token; only state hues are seeded locally.",
+      "Wallpaper-safe: a scrim and a text lift that grow only as the background becomes transparent.",
+      "Attention-ordered: one icon + one colour role per state; the list is sorted by what needs the person.",
+      "Touch-only: 60 px targets, no hover, tap opens GitHub, top chips filter."
+    ],
+    "rules": [
+      { "name": "The Borrowed Palette Rule", "body": "style.css never declares a surface, text or accent hex. Those come from --x-text, --x-bg, --x-accent (Style preset, or the user's iCUE colour pickers, which win). The three state seeds are the only literal colours CI Pulse owns.", "section": "colors" },
+      { "name": "The Toward-Ink Rule", "body": "A state colour is always its seed mixed toward --x-text, never the raw seed. That is what keeps red legible on Paper and on Abyss with the same rule.", "section": "colors" },
+      { "name": "The See-Through Rule", "body": "Legibility scales with transparency, never with the Style. --see = 1 - --x-bg-opacity; --scrim (the background colour at --see x 55%) is layered under every tile and chip fill; --lift (a 1 px 2 px text shadow of the background colour at --see x 85%) sits under all text. At an opaque background both are zero.", "section": "colors" },
+      { "name": "The 18 px Floor Rule", "body": "Nothing a person reads is smaller than 18 px. Titles and numerals scale up for larger slots; the floor never scales down.", "section": "typography" },
+      { "name": "The Scrim-Under-Everything Rule", "body": "Every filled surface is the Style's fill on top and the scrim beneath, so a tile reads on any wallpaper without becoming an opaque block. The loading/error plate is made transparent for the same reason.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do take every surface, text and accent colour from --x-* and --s-*, with a local fallback only (--tint, --hair) where a Style sets none.",
+      "Do mix every state colour toward --x-text (72-76% seed) and put --scrim under every fill and --lift under all text.",
+      "Do give every tappable element a 60px target, visibly or through an invisible margin, with role=\"button\", Enter/Space, and a 2px accent focus outline.",
+      "Do pair every state with both its icon and its role colour, and sort by the attention ranks above.",
+      "Do page the list with the pager chip and collapse summary words in the documented order rather than scrolling or shrinking text.",
+      "Do verify a change under Apple (default), Paper, Terminal and Brutalist at 60-90% background."
+    ],
+    "donts": [
+      "Don't edit widget-styles.css, xeneon-widget.css or widget-runtime.js; they are verbatim copies from icue-edge-widgets/shared.",
+      "Don't restate a Style preset's colours as CI Pulse's palette or hard-code them in style.css.",
+      "Don't rely on hover for anything; the only press feedback is a 0.985 scale on :active.",
+      "Don't show \"no CI\", \"not started\" or \"could not read\" in green or red.",
+      "Don't set text under 18px.",
+      "Don't put an opaque block over the wallpaper, including the error plate."
+    ]
+  }
+}
